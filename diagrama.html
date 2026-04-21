@@ -1,0 +1,2033 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Diagrama de Clases</title>
+        <link rel="stylesheet" href="./diagrama.css">
+    </head>
+    <body>
+        <div class="progress-bar" id="progressBar"></div>
+
+        <div class="presentation">
+
+            <!-- SLIDE APOYO 4: ¿QUÉ ES UN DIAGRAMA DE CLASES? -->
+            <div class="slide">
+                <div class="slide-header">
+                    <div class="slide-number">Apoyo Slide 4</div>
+                    <h1>¿Qué es un Diagrama de Clases?</h1>
+                </div>
+                <div class="content">
+                    <h2>Explicación con ejemplo práctico</h2>
+
+                    <div class="highlight-box" style="margin-top: 30px;">
+                        <h3 style="color: white; margin-top: 0;">Definición
+                            Simple</h3>
+                        <p
+                            style="font-size: 19px; color: white; margin: 0; line-height: 1.8;">
+                            Un diagrama de clases es un **dibujo** que muestra
+                            las clases de tu programa,
+                            qué atributos y métodos tienen, y cómo se relacionan
+                            entre sí. Es como un mapa
+                            visual de todo tu sistema.
+                        </p>
+                    </div>
+
+                    <div class="two-columns" style="margin-top: 30px;">
+
+                        <div>
+                            <h3 style="color: var(--color-primary);">Ejemplo:
+                                Sistema de Biblioteca</h3>
+                            <p style="font-size: 17px; line-height: 1.8;">
+                                Imagina que debes programar una biblioteca.
+                                Necesitas:
+                            </p>
+                            <ul style="font-size: 16px; line-height: 1.8;">
+                                <li>Clase <strong>Libro</strong>: título, autor,
+                                    ISBN</li>
+                                <li>Clase <strong>Usuario</strong>: nombre,
+                                    email</li>
+                                <li>Clase <strong>Préstamo</strong>: fecha,
+                                    libro, usuario</li>
+                            </ul>
+                            <p style="font-size: 16px; margin-top: 15px;">
+                                En vez de empezar a programar directamente,
+                                primero dibujas cómo estas
+                                clases se conectan.
+                            </p>
+                        </div>
+
+                        <div>
+                            <div
+                                style="border: 3px solid #333; padding: 20px; background: #f5f5f5; border-radius: 8px;">
+                                <div
+                                    style="text-align: center; margin-bottom: 20px;">
+                                    <div
+                                        style="display: inline-block; border: 2px solid #2b255f; padding: 15px; background: white; margin: 5px;">
+                                        <strong>Libro</strong><br>
+                                        <small>+ titulo<br>+ autor<br>+
+                                            isbn</small>
+                                    </div>
+                                </div>
+                                <div
+                                    style="text-align: center; margin-bottom: 20px;">
+                                    <div
+                                        style="display: inline-block; border: 2px solid #2b255f; padding: 15px; background: white; margin: 5px;">
+                                        <strong>Usuario</strong><br>
+                                        <small>+ nombre<br>+ email</small>
+                                    </div>
+                                </div>
+                                <div style="text-align: center;">
+                                    <div
+                                        style="display: inline-block; border: 2px solid #2b255f; padding: 15px; background: white; margin: 5px;">
+                                        <strong>Préstamo</strong><br>
+                                        <small>+ fecha<br>+ libro<br>+
+                                            usuario</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="card"
+                        style="margin-top: 30px; background: #e3f2fd; border-left: 5px solid #2196f3;">
+                        <h3 style="color: #1565c0; margin-top: 0;">El diagrama
+                            UML te muestra</h3>
+                        <div
+                            style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; margin-top: 15px;">
+                            <div>
+                                <strong
+                                    style="color: var(--color-secondary); font-size: 18px;">📦
+                                    Las Clases</strong>
+                                <p style="margin: 10px 0 0 0; font-size: 16px;">
+                                    Qué "cosas" existen en tu sistema (Libro,
+                                    Usuario, Préstamo)
+                                </p>
+                            </div>
+                            <div>
+                                <strong
+                                    style="color: var(--color-secondary); font-size: 18px;">📋
+                                    Sus Atributos y Métodos</strong>
+                                <p style="margin: 10px 0 0 0; font-size: 16px;">
+                                    Qué datos tienen y qué acciones pueden hacer
+                                </p>
+                            </div>
+                            <div>
+                                <strong
+                                    style="color: var(--color-secondary); font-size: 18px;">🔗
+                                    Sus Relaciones</strong>
+                                <p style="margin: 10px 0 0 0; font-size: 16px;">
+                                    Cómo se conectan entre sí (un Préstamo tiene
+                                    un Libro y un Usuario)
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="success-box" style="margin-top: 30px;">
+                        <h4 style="margin-top: 0;">¿Por Qué es Útil?</h4>
+                        <p style="font-size: 17px; margin: 0;">
+                            Antes de escribir código, ver todo en un diagrama te
+                            ayuda a detectar problemas:
+                            "Ah, me falta una clase para manejar multas por retraso"
+                            o "Esta relación no tiene sentido".
+                            Es como hacer el plano de una casa antes de
+                            construirla.
+                        </p>
+                    </div>
+                </div>
+                <div class="slide-footer">
+                    <img src="/sustantiva.png" alt="Bootcamp"
+                        class="footer-logo">
+                    <div class="page-number">A4</div>
+                </div>
+            </div>
+
+            <!-- SLIDE APOYO 5: ¿PARA QUÉ SIRVEN LOS DIAGRAMAS DE CLASES? -->
+            <div class="slide">
+                <div class="slide-header">
+                    <div class="slide-number">Apoyo Slide 5</div>
+                    <h1>¿Para qué Sirven los Diagramas de Clases?</h1>
+                </div>
+                <div class="content">
+                    <h2>Usos prácticos en el desarrollo de software</h2>
+
+                    <div
+                        style="display: grid; grid-template-columns: 1fr 1fr; gap: 25px; margin-top: 30px;">
+
+                        <div class="card"
+                            style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 25px;">
+                            <h3
+                                style="color: white; margin: 0 0 15px 0; font-size: 22px;">1.
+                                Planificar ANTES de Programar</h3>
+                            <p
+                                style="font-size: 16px; margin: 0; line-height: 1.8;">
+                                Dibujas las clases y relaciones primero.
+                                Detectas problemas en 10 minutos en vez de 10
+                                horas programando.
+                            </p>
+                            <p
+                                style="font-size: 15px; margin-top: 15px; font-style: italic;">
+                                Ejemplo:
+                                "Olvidé la clase Categoría para organizar los productos"
+                            </p>
+                        </div>
+
+                        <div class="card"
+                            style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); color: white; padding: 25px;">
+                            <h3
+                                style="color: white; margin: 0 0 15px 0; font-size: 22px;">2.
+                                Comunicarte con el Equipo</h3>
+                            <p
+                                style="font-size: 16px; margin: 0; line-height: 1.8;">
+                                Todos ven el mismo diagrama y entienden cómo
+                                funciona el sistema. No hay confusión sobre qué
+                                hace cada clase.
+                            </p>
+                            <p
+                                style="font-size: 15px; margin-top: 15px; font-style: italic;">
+                                Ejemplo:
+                                "Juan programa Usuario, yo programo Pedido, ambos sabemos cómo se conectan"
+                            </p>
+                        </div>
+
+                        <div class="card"
+                            style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); color: white; padding: 25px;">
+                            <h3
+                                style="color: white; margin: 0 0 15px 0; font-size: 22px;">3.
+                                Documentar el Sistema</h3>
+                            <p
+                                style="font-size: 16px; margin: 0; line-height: 1.8;">
+                                Un nuevo programador mira el diagrama y entiende
+                                todo el sistema en 5 minutos, sin leer miles de
+                                líneas de código.
+                            </p>
+                            <p
+                                style="font-size: 15px; margin-top: 15px; font-style: italic;">
+                                Ejemplo:
+                                "Este diagrama tiene 2 años pero sigue vigente"
+                            </p>
+                        </div>
+
+                        <div class="card"
+                            style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); color: white; padding: 25px;">
+                            <h3
+                                style="color: white; margin: 0 0 15px 0; font-size: 22px;">4.
+                                Explicar a No-Técnicos</h3>
+                            <p
+                                style="font-size: 16px; margin: 0; line-height: 1.8;">
+                                Jefes, clientes, diseñadores... todos entienden
+                                un diagrama visual. No necesitan saber
+                                programar.
+                            </p>
+                            <p
+                                style="font-size: 15px; margin-top: 15px; font-style: italic;">
+                                Ejemplo:
+                                "El cliente ve que falta la clase Descuento y lo pide ahora, no después"
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="card"
+                        style="margin-top: 30px; background: #fff3cd; border-left: 5px solid #ffc107;">
+                        <h3 style="color: #856404; margin-top: 0;">Caso Real:
+                            E-Commerce</h3>
+                        <p
+                            style="font-size: 17px; line-height: 1.8; margin-bottom: 15px;">
+                            Te piden crear una tienda online. Dibuj
+
+                            as el diagrama con:
+                        </p>
+                        <div
+                            style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+                            <div>
+                                <strong>Clases:</strong>
+                                <ul style="margin-top: 5px; font-size: 16px;">
+                                    <li>Usuario</li>
+                                    <li>Producto</li>
+                                    <li>Carrito</li>
+                                    <li>Pedido</li>
+                                    <li>Pago</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <strong>Relaciones:</strong>
+                                <ul style="margin-top: 5px; font-size: 16px;">
+                                    <li>Usuario tiene Carrito</li>
+                                    <li>Carrito contiene Productos</li>
+                                    <li>Pedido tiene Pago</li>
+                                    <li>Usuario hace Pedidos</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <p
+                            style="font-size: 16px; margin-top: 15px; color: #856404;">
+                            <strong>Resultado:</strong> El cliente ve el
+                            diagrama y dice "Falta la clase Envío". Lo agregas
+                            al diagrama en 2 minutos,
+                            en vez de reescribir código 2 días después.
+                        </p>
+                    </div>
+
+                    <div class="highlight-box" style="margin-top: 30px;">
+                        <h3 style="color: white; margin-top: 0;">Resumen</h3>
+                        <p style="font-size: 18px; color: white; margin: 0;">
+                            Los diagramas de clases sirven para
+                            <strong>pensar</strong>, <strong>comunicar</strong>
+                            y
+                            <strong>documentar</strong> ANTES y DURANTE el
+                            desarrollo. Son el mapa que guía todo el proyecto.
+                        </p>
+                    </div>
+                </div>
+                <div class="slide-footer">
+                    <img src="/sustantiva.png" alt="Bootcamp"
+                        class="footer-logo">
+                    <div class="page-number">A5</div>
+                </div>
+            </div>
+
+            <!-- SLIDE APOYO 6: NOTACIÓN DE UN DIAGRAMA DE CLASES (Parte 1) -->
+            <div class="slide">
+                <div class="slide-header">
+                    <div class="slide-number">Apoyo Slide 6</div>
+                    <h1>Notación de un Diagrama de Clases</h1>
+                </div>
+                <div class="content">
+                    <h2>Las 3 secciones explicadas con código</h2>
+
+                    <div style="display: flex; gap: 30px; margin-top: 30px;">
+
+                        <div style="flex: 1;">
+                            <h3 style="color: var(--color-primary);">Diagrama
+                                UML</h3>
+                            <div
+                                style="border: 4px solid #333; background: white; border-radius: 8px; overflow: hidden; margin-top: 15px;">
+                                <div
+                                    style="background: #f78a42; color: white; padding: 20px; text-align: center; border-bottom: 3px solid #333;">
+                                    <strong
+                                        style="font-size: 24px;">Coche</strong>
+                                </div>
+                                <div
+                                    style="background: #fff9e6; padding: 20px; border-bottom: 3px solid #333;">
+                                    <div
+                                        style="font-size: 17px; line-height: 2;">
+                                        + marca : string<br>
+                                        + modelo : string<br>
+                                        + año : int<br>
+                                        - kilometraje : float
+                                    </div>
+                                </div>
+                                <div
+                                    style="background: #e6f7ff; padding: 20px;">
+                                    <div
+                                        style="font-size: 17px; line-height: 2;">
+                                        + arrancar() : void<br>
+                                        + acelerar(velocidad: int) : void<br>
+                                        + obtener_km() : float<br>
+                                        - resetear_km() : void
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div style="flex: 1;">
+                            <h3 style="color: var(--color-primary);">Código
+                                Python</h3>
+                            <div class="code-block" style="margin-top: 15px;">
+                                <pre><code><span class="code-comment"># Nombre de la clase (Sección 1)</span>
+<span class="code-tag">class</span> <span class="code-attr">Coche</span>:
+    
+    <span class="code-comment"># Atributos (Sección 2)</span>
+    <span class="code-tag">def</span> <span class="code-attr">__init__</span>(self, marca, modelo, año):
+        self.marca = marca        <span class="code-comment"># + público</span>
+        self.modelo = modelo      <span class="code-comment"># + público</span>
+        self.año = año            <span class="code-comment"># + público</span>
+        self.__kilometraje = <span class="code-value">0</span>    <span class="code-comment"># - privado</span>
+    
+    <span class="code-comment"># Métodos (Sección 3)</span>
+    <span class="code-tag">def</span> <span class="code-attr">arrancar</span>(self):
+        <span class="code-tag">print</span>(<span class="code-value">"Motor encendido"</span>)
+    
+    <span class="code-tag">def</span> <span class="code-attr">acelerar</span>(self, velocidad):
+        <span class="code-tag">print</span>(<span class="code-value">f"Acelerando a </span>{velocidad}<span class="code-value"> km/h"</span>)
+    
+    <span class="code-tag">def</span> <span class="code-attr">obtener_km</span>(self):
+        <span class="code-tag">return</span> self.__kilometraje
+    
+    <span class="code-tag">def</span> <span class="code-attr">__resetear_km</span>(self):
+        self.__kilometraje = <span class="code-value">0</span></code></pre>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="card"
+                        style="margin-top: 30px; background: #e3f2fd; border-left: 5px solid #2196f3;">
+                        <h3 style="color: #1565c0; margin-top: 0;">Sintaxis de
+                            Atributos en UML</h3>
+                        <div class="code-block"
+                            style="margin-top: 15px; background: white;">
+                            <pre><code><span class="code-comment">[visibilidad] nombre : tipo = valor_inicial {propiedades}</span>
+
+<span class="code-comment">Ejemplos:</span>
+<span class="code-value">+</span> marca : string                  <span class="code-comment"># Público, tipo string, sin valor inicial</span>
+<span class="code-value">-</span> kilometraje : float = <span class="code-value">0.0</span>      <span class="code-comment"># Privado, tipo float, inicia en 0.0</span>
+<span class="code-value">#</span> velocidad_max : int = <span class="code-value">180</span>     <span class="code-comment"># Protegido, tipo int, inicia en 180</span></code></pre>
+                        </div>
+                    </div>
+
+                    <div class="highlight-box" style="margin-top: 30px;">
+                        <h3 style="color: white; margin-top: 0;">Regla de
+                            Oro</h3>
+                        <p style="font-size: 18px; color: white; margin: 0;">
+                            Si NO pones visibilidad (+, -, #), por defecto se
+                            entiende que NO está definida.
+                            En Python, todo es público por defecto, pero usamos
+                            __ para simular privado.
+                        </p>
+                    </div>
+                </div>
+                <div class="slide-footer">
+                    <img src="/sustantiva.png" alt="Bootcamp"
+                        class="footer-logo">
+                    <div class="page-number">A6</div>
+                </div>
+            </div>
+
+            <!-- SLIDE APOYO 7: NOTACIÓN DE UN DIAGRAMA DE CLASES (Parte 2 - Visibilidad) -->
+            <div class="slide">
+                <div class="slide-header">
+                    <div class="slide-number">Apoyo Slide 7</div>
+                    <h1>Notación de un Diagrama de Clases</h1>
+                </div>
+                <div class="content">
+                    <h2>Símbolos de visibilidad con ejemplos</h2>
+
+                    <div class="card"
+                        style="margin-top: 30px; background: white; border: 3px solid #333;">
+                        <table style="width: 100%;">
+                            <thead>
+                                <tr style="background: #2b255f; color: white;">
+                                    <th
+                                        style="padding: 15px; text-align: left; font-size: 18px;">UML</th>
+                                    <th
+                                        style="padding: 15px; text-align: left; font-size: 18px;">Python</th>
+                                    <th
+                                        style="padding: 15px; text-align: left; font-size: 18px;">¿Quién
+                                        puede acceder?</th>
+                                    <th
+                                        style="padding: 15px; text-align: left; font-size: 18px;">Ejemplo</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr style="background: #e8f5e9;">
+                                    <td
+                                        style="padding: 15px; font-size: 24px; font-weight: bold; color: #4caf50;">+</td>
+                                    <td
+                                        style="padding: 15px;"><code>nombre</code></td>
+                                    <td
+                                        style="padding: 15px; font-size: 16px;">Todos
+                                        desde cualquier parte</td>
+                                    <td
+                                        style="padding: 15px; font-size: 15px;">usuario.nombre</td>
+                                </tr>
+                                <tr style="background: #ffebee;">
+                                    <td
+                                        style="padding: 15px; font-size: 24px; font-weight: bold; color: #f44336;">-</td>
+                                    <td
+                                        style="padding: 15px;"><code>__saldo</code></td>
+                                    <td
+                                        style="padding: 15px; font-size: 16px;">Solo
+                                        dentro de la misma clase</td>
+                                    <td
+                                        style="padding: 15px; font-size: 15px;">self.__saldo</td>
+                                </tr>
+                                <tr style="background: #fff3e0;">
+                                    <td
+                                        style="padding: 15px; font-size: 24px; font-weight: bold; color: #ff9800;">#</td>
+                                    <td
+                                        style="padding: 15px;"><code>_password</code></td>
+                                    <td
+                                        style="padding: 15px; font-size: 16px;">La
+                                        clase y clases hijas</td>
+                                    <td
+                                        style="padding: 15px; font-size: 15px;">self._password</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="two-columns" style="margin-top: 30px;">
+
+                        <div>
+                            <h3 style="color: var(--color-primary);">Ejemplo:
+                                Cuenta Bancaria</h3>
+                            <div class="code-block" style="margin-top: 15px;">
+                                <pre><code><span class="code-tag">class</span> <span class="code-attr">CuentaBancaria</span>:
+    <span class="code-tag">def</span> <span class="code-attr">__init__</span>(self, titular):
+        self.titular = titular         <span class="code-comment"># + Público</span>
+        self.__saldo = <span class="code-value">0</span>                <span class="code-comment"># - Privado</span>
+        self._numero = <span class="code-value">"123456"</span>        <span class="code-comment"># # Protegido</span>
+    
+    <span class="code-tag">def</span> <span class="code-attr">depositar</span>(self, monto):       <span class="code-comment"># + Público</span>
+        self.__saldo += monto
+    
+    <span class="code-tag">def</span> <span class="code-attr">__validar</span>(self):             <span class="code-comment"># - Privado</span>
+        <span class="code-tag">return</span> self.__saldo >= <span class="code-value">0</span>
+
+<span class="code-comment"># Uso:</span>
+cuenta = <span class="code-attr">CuentaBancaria</span>(<span class="code-value">"Juan"</span>)
+<span class="code-tag">print</span>(cuenta.titular)          <span class="code-comment"># ✓ OK - Público</span>
+<span class="code-tag">print</span>(cuenta.__saldo)         <span class="code-comment"># ✗ ERROR - Privado</span>
+cuenta.depositar(<span class="code-value">100</span>)            <span class="code-comment"># ✓ OK - Público</span></code></pre>
+                            </div>
+                        </div>
+
+                        <div>
+                            <h3 style="color: var(--color-primary);">Diagrama
+                                UML</h3>
+                            <div
+                                style="border: 3px solid #333; background: white; margin-top: 15px; border-radius: 8px; overflow: hidden;">
+                                <div
+                                    style="background: #2b255f; color: white; padding: 15px; text-align: center; font-weight: bold; font-size: 20px;">
+                                    CuentaBancaria
+                                </div>
+                                <div
+                                    style="border-bottom: 2px solid #333; padding: 15px; font-size: 16px;">
+                                    <div
+                                        style="margin-bottom: 8px; color: #4caf50;"><strong>+</strong>
+                                        titular : string</div>
+                                    <div
+                                        style="margin-bottom: 8px; color: #f44336;"><strong>-</strong>
+                                        saldo : float</div>
+                                    <div
+                                        style="color: #ff9800;"><strong>#</strong>
+                                        numero : string</div>
+                                </div>
+                                <div style="padding: 15px; font-size: 16px;">
+                                    <div
+                                        style="margin-bottom: 8px; color: #4caf50;"><strong>+</strong>
+                                        depositar(monto: float) : void</div>
+                                    <div
+                                        style="color: #f44336;"><strong>-</strong>
+                                        validar() : bool</div>
+                                </div>
+                            </div>
+
+                            <div class="note-box" style="margin-top: 20px;">
+                                <p style="margin: 0; font-size: 15px;">
+                                    <strong>Nota:</strong> En Python, el __
+                                    (doble guion bajo) hace que el
+                                    atributo/método sea "privado".
+                                    El _ (un guion bajo) es una convención para
+                                    "protegido" pero no lo hace realmente
+                                    privado.
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="slide-footer">
+                    <img src="/sustantiva.png" alt="Bootcamp"
+                        class="footer-logo">
+                    <div class="page-number">A7</div>
+                </div>
+            </div>
+
+            <!-- SLIDE APOYO 8: NOTACIÓN DE UN DIAGRAMA DE CLASES (Parte 3 - Ejemplos Completos) -->
+            <div class="slide">
+                <div class="slide-header">
+                    <div class="slide-number">Apoyo Slide 8</div>
+                    <h1>Notación de un Diagrama de Clases</h1>
+                </div>
+                <div class="content">
+                    <h2>Ejemplo completo: Clase Libro</h2>
+
+                    <div class="two-columns" style="margin-top: 30px;">
+
+                        <div>
+                            <h3 style="color: var(--color-primary);">Diagrama
+                                UML Completo</h3>
+                            <div
+                                style="border: 4px solid #333; background: white; border-radius: 8px; overflow: hidden; margin-top: 15px;">
+                                <div
+                                    style="background: #f78a42; color: white; padding: 15px; text-align: center; font-weight: bold; font-size: 22px;">
+                                    Libro
+                                </div>
+                                <div
+                                    style="border-bottom: 3px solid #333; padding: 15px; font-size: 16px; line-height: 2;">
+                                    - titulo : string<br>
+                                    - isbn : long<br>
+                                    - autor : string<br>
+                                    - añoPublicacion : int
+                                </div>
+                                <div
+                                    style="padding: 15px; font-size: 16px; line-height: 2;">
+                                    + Libro(entrada: string, entrada: long,
+                                    entrada: string, entrada: int)<br>
+                                    + getTitulo() : string<br>
+                                    + setTitulo(entrada: string)<br>
+                                    + getIsbn() : long<br>
+                                    + setIsbn(entrada: long)<br>
+                                    + getAutor() : string<br>
+                                    + setAutor(entrada: string)<br>
+                                    + getAñoPublicacion() : int<br>
+                                    + setAñoPublicacion(entrada: int)
+                                </div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <h3 style="color: var(--color-primary);">Código
+                                Python Equivalente</h3>
+                            <div class="code-block" style="margin-top: 15px;">
+                                <pre><code><span class="code-tag">class</span> <span class="code-attr">Libro</span>:
+    <span class="code-comment"># Constructor (el método especial __init__)</span>
+    <span class="code-tag">def</span> <span class="code-attr">__init__</span>(self, titulo, isbn, autor, año):
+        self.__titulo = titulo
+        self.__isbn = isbn
+        self.__autor = autor
+        self.__año_publicacion = año
+    
+    <span class="code-comment"># Getters (obtener valores)</span>
+    <span class="code-tag">def</span> <span class="code-attr">get_titulo</span>(self):
+        <span class="code-tag">return</span> self.__titulo
+    
+    <span class="code-tag">def</span> <span class="code-attr">get_isbn</span>(self):
+        <span class="code-tag">return</span> self.__isbn
+    
+    <span class="code-tag">def</span> <span class="code-attr">get_autor</span>(self):
+        <span class="code-tag">return</span> self.__autor
+    
+    <span class="code-tag">def</span> <span class="code-attr">get_año_publicacion</span>(self):
+        <span class="code-tag">return</span> self.__año_publicacion
+    
+    <span class="code-comment"># Setters (modificar valores)</span>
+    <span class="code-tag">def</span> <span class="code-attr">set_titulo</span>(self, titulo):
+        self.__titulo = titulo
+    
+    <span class="code-tag">def</span> <span class="code-attr">set_isbn</span>(self, isbn):
+        self.__isbn = isbn
+    
+    <span class="code-tag">def</span> <span class="code-attr">set_autor</span>(self, autor):
+        self.__autor = autor
+    
+    <span class="code-tag">def</span> <span class="code-attr">set_año_publicacion</span>(self, año):
+        self.__año_publicacion = año</code></pre>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="card"
+                        style="margin-top: 30px; background: #fff3cd; border-left: 5px solid #ffc107;">
+                        <h3 style="color: #856404; margin-top: 0;">Detalles
+                            Importantes</h3>
+                        <ul
+                            style="font-size: 17px; line-height: 1.8; margin-bottom: 0;">
+                            <li><strong>long</strong> en UML =
+                                <strong>int</strong> en Python (número entero
+                                grande)</li>
+                            <li><strong>string</strong> en UML =
+                                <strong>str</strong> en Python (cadena de
+                                texto)</li>
+                            <li>El constructor en UML se escribe como <code>+
+                                    Libro(...)</code>, en Python es
+                                <code>__init__</code></li>
+                            <li>Los getters/setters son métodos públicos (+) que
+                                acceden a atributos privados (-)</li>
+                            <li><strong>void</strong> = no retorna nada (solo
+                                hace algo)</li>
+                        </ul>
+                    </div>
+
+                    <div class="success-box" style="margin-top: 30px;">
+                        <h4 style="margin-top: 0;">¿Por Qué Getters y
+                            Setters?</h4>
+                        <p style="font-size: 17px; margin: 0;">
+                            Hacemos los atributos privados (-) y creamos métodos
+                            públicos (+) para accederlos.
+                            Así controlamos cómo se modifican los datos. Por
+                            ejemplo, en <code>set_año_publicacion</code>
+                            podríamos validar que el año no sea del futuro.
+                        </p>
+                    </div>
+                </div>
+                <div class="slide-footer">
+                    <img src="/sustantiva.png" alt="Bootcamp"
+                        class="footer-logo">
+                    <div class="page-number">A8</div>
+                </div>
+            </div>
+
+            <!-- SLIDE APOYO 9: ATRIBUTOS Y MÉTODOS EN UN DIAGRAMA DE CLASES (Atributos) -->
+            <div class="slide">
+                <div class="slide-header">
+                    <div class="slide-number">Apoyo Slide 9</div>
+                    <h1>Atributos y Métodos en un Diagrama de Clases</h1>
+                </div>
+                <div class="content">
+                    <h2>Atributos en UML - Sintaxis completa</h2>
+
+                    <div class="card"
+                        style="margin-top: 30px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 30px;">
+                        <h3
+                            style="color: white; margin-top: 0; font-size: 24px;">Sintaxis
+                            de Atributos en UML</h3>
+                        <div class="code-block"
+                            style="margin-top: 15px; background: #1a1a2e; color: white;">
+                            <pre><code style="color: white;"><span style="color: #ff6b6b;">[visibilidad]</span> <span style="color: #4ecdc4;">nombre</span> <span style="color: #ffe66d;">:</span> <span style="color: #95e1d3;">tipo</span> <span style="color: #ffd93d;">=</span> <span style="color: #c7f0db;">valor_inicial</span> <span style="color: #a8dadc;">{propiedades}</span></code></pre>
+                        </div>
+                        <p
+                            style="font-size: 16px; margin-top: 20px; margin-bottom: 0;">
+                            Si no se especifica visibilidad, significa que no
+                            está definida (sin visibilidad por defecto).
+                        </p>
+                    </div>
+
+                    <div class="two-columns" style="margin-top: 30px;">
+
+                        <div>
+                            <h3 style="color: var(--color-primary);">Ejemplos de
+                                Atributos UML</h3>
+                            <div
+                                style="border: 3px solid #333; padding: 20px; background: #f5f5f5; border-radius: 8px;">
+                                <div style="font-size: 17px; line-height: 2.5;">
+                                    <code
+                                        style="background: white; padding: 5px;">+
+                                        nombre : string</code><br>
+                                    <small style="color: #666;">Público, tipo
+                                        texto, sin valor inicial</small>
+                                    <hr style="margin: 15px 0;">
+
+                                    <code
+                                        style="background: white; padding: 5px;">-
+                                        edad : int = 0</code><br>
+                                    <small style="color: #666;">Privado, tipo
+                                        entero, inicia en 0</small>
+                                    <hr style="margin: 15px 0;">
+
+                                    <code
+                                        style="background: white; padding: 5px;">#
+                                        saldo : float = 100.0</code><br>
+                                    <small style="color: #666;">Protegido, tipo
+                                        decimal, inicia en 100.0</small>
+                                    <hr style="margin: 15px 0;">
+
+                                    <code
+                                        style="background: white; padding: 5px;">+
+                                        activo : bool = true</code><br>
+                                    <small style="color: #666;">Público, tipo
+                                        booleano, inicia en verdadero</small>
+                                    <hr style="margin: 15px 0;">
+
+                                    <code
+                                        style="background: white; padding: 5px;">emails
+                                        : list</code><br>
+                                    <small style="color: #666;">Sin visibilidad,
+                                        tipo lista</small>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <h3 style="color: var(--color-primary);">Traducción
+                                a Python</h3>
+                            <div class="code-block" style="margin-top: 15px;">
+                                <pre><code><span class="code-tag">class</span> <span class="code-attr">Persona</span>:
+    <span class="code-tag">def</span> <span class="code-attr">__init__</span>(self):
+        <span class="code-comment"># + nombre : string</span>
+        self.nombre = <span class="code-value">""</span>
+        
+        <span class="code-comment"># - edad : int = 0</span>
+        self.__edad = <span class="code-value">0</span>
+        
+        <span class="code-comment"># # saldo : float = 100.0</span>
+        self._saldo = <span class="code-value">100.0</span>
+        
+        <span class="code-comment"># + activo : bool = true</span>
+        self.activo = <span class="code-value">True</span>
+        
+        <span class="code-comment"># emails : list (sin visibilidad)</span>
+        self.emails = []</code></pre>
+                            </div>
+
+                            <div class="note-box" style="margin-top: 20px;">
+                                <p style="margin: 0; font-size: 16px;">
+                                    <strong>Tip:</strong> En Python usamos
+                                    <code>True/False</code> en vez de
+                                    <code>true/false</code>
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="card"
+                        style="margin-top: 30px; background: #e8f5e9; border-left: 5px solid #4caf50;">
+                        <h3 style="color: #2e7d32; margin-top: 0;">Tipos de
+                            Datos Comunes</h3>
+                        <table style="width: 100%; margin-top: 15px;">
+                            <tr style="background: white;">
+                                <td
+                                    style="padding: 12px; border: 2px solid #4caf50;"><strong>UML</strong></td>
+                                <td
+                                    style="padding: 12px; border: 2px solid #4caf50;"><strong>Python</strong></td>
+                                <td
+                                    style="padding: 12px; border: 2px solid #4caf50;"><strong>Ejemplo</strong></td>
+                            </tr>
+                            <tr>
+                                <td
+                                    style="padding: 12px; border: 2px solid #4caf50;">string</td>
+                                <td
+                                    style="padding: 12px; border: 2px solid #4caf50;">str</td>
+                                <td
+                                    style="padding: 12px; border: 2px solid #4caf50;">"Hola"</td>
+                            </tr>
+                            <tr style="background: white;">
+                                <td
+                                    style="padding: 12px; border: 2px solid #4caf50;">int
+                                    / long</td>
+                                <td
+                                    style="padding: 12px; border: 2px solid #4caf50;">int</td>
+                                <td
+                                    style="padding: 12px; border: 2px solid #4caf50;">42</td>
+                            </tr>
+                            <tr>
+                                <td
+                                    style="padding: 12px; border: 2px solid #4caf50;">float
+                                    / double</td>
+                                <td
+                                    style="padding: 12px; border: 2px solid #4caf50;">float</td>
+                                <td
+                                    style="padding: 12px; border: 2px solid #4caf50;">3.14</td>
+                            </tr>
+                            <tr style="background: white;">
+                                <td
+                                    style="padding: 12px; border: 2px solid #4caf50;">bool
+                                    / boolean</td>
+                                <td
+                                    style="padding: 12px; border: 2px solid #4caf50;">bool</td>
+                                <td
+                                    style="padding: 12px; border: 2px solid #4caf50;">True
+                                    / False</td>
+                            </tr>
+                            <tr>
+                                <td
+                                    style="padding: 12px; border: 2px solid #4caf50;">list
+                                    / array</td>
+                                <td
+                                    style="padding: 12px; border: 2px solid #4caf50;">list</td>
+                                <td
+                                    style="padding: 12px; border: 2px solid #4caf50;">[1,
+                                    2, 3]</td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+                <div class="slide-footer">
+                    <img src="/sustantiva.png" alt="Bootcamp"
+                        class="footer-logo">
+                    <div class="page-number">A9</div>
+                </div>
+            </div>
+
+            <!-- SLIDE APOYO 10: ATRIBUTOS Y MÉTODOS EN UN DIAGRAMA DE CLASES (Métodos) -->
+            <div class="slide">
+                <div class="slide-header">
+                    <div class="slide-number">Apoyo Slide 10</div>
+                    <h1>Atributos y Métodos en un Diagrama de Clases</h1>
+                </div>
+                <div class="content">
+                    <h2>Métodos en UML - Sintaxis completa</h2>
+
+                    <div class="card"
+                        style="margin-top: 30px; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); color: white; padding: 30px;">
+                        <h3
+                            style="color: white; margin-top: 0; font-size: 24px;">Sintaxis
+                            de Métodos en UML</h3>
+                        <div class="code-block"
+                            style="margin-top: 15px; background: #1a1a2e; color: white;">
+                            <pre><code style="color: white;"><span style="color: #ff6b6b;">[visibilidad]</span> <span style="color: #4ecdc4;">nombre</span><span style="color: #ffe66d;">(</span><span style="color: #95e1d3;">parámetros</span><span style="color: #ffe66d;">)</span> <span style="color: #ffe66d;">:</span> <span style="color: #c7f0db;">tipo_devuelto</span> <span style="color: #a8dadc;">{propiedades}</span></code></pre>
+                        </div>
+                        <p
+                            style="font-size: 16px; margin-top: 20px; margin-bottom: 0;">
+                            <strong>void</strong> significa que no retorna nada.
+                            Si retorna algo, se especifica el tipo.
+                        </p>
+                    </div>
+
+                    <div class="two-columns" style="margin-top: 30px;">
+
+                        <div>
+                            <h3 style="color: var(--color-primary);">Ejemplos de
+                                Métodos UML</h3>
+                            <div
+                                style="border: 3px solid #333; padding: 20px; background: #f5f5f5; border-radius: 8px;">
+                                <div style="font-size: 16px; line-height: 2.5;">
+                                    <code
+                                        style="background: white; padding: 5px;">+
+                                        saludar() : void</code><br>
+                                    <small style="color: #666;">Público, sin
+                                        parámetros, no retorna nada</small>
+                                    <hr style="margin: 15px 0;">
+
+                                    <code
+                                        style="background: white; padding: 5px;">+
+                                        calcular_edad(año: int) : int</code><br>
+                                    <small style="color: #666;">Público, recibe
+                                        año, retorna entero</small>
+                                    <hr style="margin: 15px 0;">
+
+                                    <code
+                                        style="background: white; padding: 5px;">-
+                                        validar_pin(pin: string) :
+                                        bool</code><br>
+                                    <small style="color: #666;">Privado, recibe
+                                        texto, retorna booleano</small>
+                                    <hr style="margin: 15px 0;">
+
+                                    <code
+                                        style="background: white; padding: 5px;">+
+                                        suma(a: int, b: int) : int</code><br>
+                                    <small style="color: #666;">Público, recibe
+                                        2 enteros, retorna entero</small>
+                                    <hr style="margin: 15px 0;">
+
+                                    <code
+                                        style="background: white; padding: 5px;">#
+                                        obtener_datos() : list</code><br>
+                                    <small style="color: #666;">Protegido, sin
+                                        parámetros, retorna lista</small>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <h3 style="color: var(--color-primary);">Traducción
+                                a Python</h3>
+                            <div class="code-block" style="margin-top: 15px;">
+                                <pre><code><span class="code-tag">class</span> <span class="code-attr">Ejemplo</span>:
+    
+    <span class="code-comment"># + saludar() : void</span>
+    <span class="code-tag">def</span> <span class="code-attr">saludar</span>(self):
+        <span class="code-tag">print</span>(<span class="code-value">"Hola"</span>)
+    
+    <span class="code-comment"># + calcular_edad(año: int) : int</span>
+    <span class="code-tag">def</span> <span class="code-attr">calcular_edad</span>(self, año):
+        <span class="code-tag">return</span> <span class="code-value">2026</span> - año
+    
+    <span class="code-comment"># - validar_pin(pin: string) : bool</span>
+    <span class="code-tag">def</span> <span class="code-attr">__validar_pin</span>(self, pin):
+        <span class="code-tag">return</span> pin == <span class="code-value">"1234"</span>
+    
+    <span class="code-comment"># + suma(a: int, b: int) : int</span>
+    <span class="code-tag">def</span> <span class="code-attr">suma</span>(self, a, b):
+        <span class="code-tag">return</span> a + b
+    
+    <span class="code-comment"># # obtener_datos() : list</span>
+    <span class="code-tag">def</span> <span class="code-attr">_obtener_datos</span>(self):
+        <span class="code-tag">return</span> [<span class="code-value">1</span>, <span class="code-value">2</span>, <span class="code-value">3</span>]</code></pre>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="card"
+                        style="margin-top: 30px; background: #fff3cd; border-left: 5px solid #ffc107;">
+                        <h3 style="color: #856404; margin-top: 0;">Diferencia:
+                            void vs tipo de retorno</h3>
+                        <div
+                            style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 15px;">
+                            <div>
+                                <strong
+                                    style="color: var(--color-secondary); font-size: 18px;">Método
+                                    void (no retorna)</strong>
+                                <div class="code-block"
+                                    style="margin-top: 10px;">
+                                    <pre><code><span class="code-tag">def</span> <span class="code-attr">imprimir_nombre</span>(self):
+    <span class="code-tag">print</span>(self.nombre)  <span class="code-comment"># Solo imprime</span>
+    <span class="code-comment"># No tiene return</span>
+
+<span class="code-comment"># Uso:</span>
+persona.imprimir_nombre()  <span class="code-comment"># Solo muestra</span></code></pre>
+                                </div>
+                            </div>
+                            <div>
+                                <strong
+                                    style="color: var(--color-secondary); font-size: 18px;">Método
+                                    con retorno</strong>
+                                <div class="code-block"
+                                    style="margin-top: 10px;">
+                                    <pre><code><span class="code-tag">def</span> <span class="code-attr">obtener_nombre</span>(self):
+    <span class="code-tag">return</span> self.nombre  <span class="code-comment"># Retorna valor</span>
+
+<span class="code-comment"># Uso:</span>
+nombre = persona.obtener_nombre()
+<span class="code-tag">print</span>(nombre)  <span class="code-comment"># Puedes usar el valor</span></code></pre>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="highlight-box" style="margin-top: 30px;">
+                        <h3 style="color: white; margin-top: 0;">Regla de
+                            Oro</h3>
+                        <p style="font-size: 18px; color: white; margin: 0;">
+                            Si un método hace algo pero no necesitas el
+                            resultado, usa <strong>void</strong>.
+                            Si necesitas usar el resultado en otra parte del
+                            código, debe retornar un tipo específico.
+                        </p>
+                    </div>
+                </div>
+                <div class="slide-footer">
+                    <img src="/sustantiva.png" alt="Bootcamp"
+                        class="footer-logo">
+                    <div class="page-number">A10</div>
+                </div>
+            </div>
+
+            <!-- SLIDE APOYO 11: COLABORACIÓN Y COMPOSICIÓN (Parte 1 - Colaboración/Agregación) -->
+            <div class="slide">
+                <div class="slide-header">
+                    <div class="slide-number">Apoyo Slide 11</div>
+                    <h1>Colaboración y Composición en un Diagrama de Clases</h1>
+                </div>
+                <div class="content">
+                    <h2>Colaboración (Agregación) - Relación "tiene un"</h2>
+
+                    <div class="highlight-box" style="margin-top: 30px;">
+                        <h3 style="color: white; margin-top: 0;">¿Qué es
+                            Colaboración/Agregación?</h3>
+                        <p
+                            style="font-size: 18px; color: white; margin: 0; line-height: 1.8;">
+                            Es una relación donde una clase
+                            <strong>"tiene"</strong> o <strong>"usa"</strong>
+                            objetos de otra clase,
+                            pero esos objetos pueden existir independientemente.
+                            Si eliminas la clase contenedora,
+                            los objetos contenidos siguen existiendo.
+                        </p>
+                    </div>
+
+                    <div class="two-columns" style="margin-top: 30px;">
+
+                        <div>
+                            <h3 style="color: var(--color-primary);">Ejemplo:
+                                Profesor y Clase</h3>
+                            <p style="font-size: 17px; line-height: 1.8;">
+                                Un <strong>Profesor</strong> tiene una
+                                <strong>Clase</strong> (lista de estudiantes).
+                                La clase forma parte del profesor, pero si el
+                                profesor se va,
+                                la clase puede seguir existiendo con otro
+                                profesor.
+                            </p>
+
+                            <div
+                                style="border: 3px solid #333; background: white; margin-top: 20px; border-radius: 8px; padding: 20px; text-align: center;">
+                                <div
+                                    style="display: inline-block; border: 2px solid #f44336; padding: 15px; margin: 10px; background: #ffe6e6;">
+                                    <strong>Profesor</strong><br>
+                                    <small>+ listOfStudents : list</small>
+                                </div>
+                                <div
+                                    style="display: inline-block; margin: 0 10px;">
+                                    <div style="font-size: 24px;">◇───</div>
+                                    <small
+                                        style="display: block; margin-top: 5px;">1
+                                        &nbsp;&nbsp;&nbsp;&nbsp; 1..*</small>
+                                </div>
+                                <div
+                                    style="display: inline-block; border: 2px solid #2196f3; padding: 15px; margin: 10px; background: #e3f2fd;">
+                                    <strong>Class</strong><br>
+                                    <small>+ Students : list</small>
+                                </div>
+                            </div>
+
+                            <div class="note-box" style="margin-top: 20px;">
+                                <p style="margin: 0; font-size: 16px;">
+                                    <strong>Rombo vacío (◇):</strong> Indica
+                                    agregación.
+                                    <strong>1..* :</strong> Significa
+                                    "uno a muchos" (un profesor puede tener
+                                    muchas clases).
+                                </p>
+                            </div>
+                        </div>
+
+                        <div>
+                            <h3 style="color: var(--color-primary);">Código
+                                Python</h3>
+                            <div class="code-block" style="margin-top: 15px;">
+                                <pre><code><span class="code-tag">class</span> <span class="code-attr">Clase</span>:
+    <span class="code-tag">def</span> <span class="code-attr">__init__</span>(self, nombre):
+        self.nombre = nombre
+        self.estudiantes = []
+    
+    <span class="code-tag">def</span> <span class="code-attr">agregar_estudiante</span>(self, estudiante):
+        self.estudiantes.append(estudiante)
+
+
+<span class="code-tag">class</span> <span class="code-attr">Profesor</span>:
+    <span class="code-tag">def</span> <span class="code-attr">__init__</span>(self, nombre):
+        self.nombre = nombre
+        self.list_of_students = []
+    
+    <span class="code-tag">def</span> <span class="code-attr">agregar_clase</span>(self, clase):
+        self.list_of_students.append(clase)
+
+
+<span class="code-comment"># Uso:</span>
+clase_python = <span class="code-attr">Clase</span>(<span class="code-value">"Python Avanzado"</span>)
+profesor = <span class="code-attr">Profesor</span>(<span class="code-value">"Miguel"</span>)
+
+profesor.agregar_clase(clase_python)
+
+<span class="code-comment"># Si eliminamos el profesor:</span>
+<span class="code-tag">del</span> profesor
+
+<span class="code-comment"># La clase sigue existiendo:</span>
+<span class="code-tag">print</span>(clase_python.nombre)  <span class="code-comment"># ✓ Funciona</span></code></pre>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="card"
+                        style="margin-top: 30px; background: #e8f5e9; border-left: 5px solid #4caf50;">
+                        <h3
+                            style="color: #2e7d32; margin-top: 0;">Características
+                            de la Agregación</h3>
+                        <ul
+                            style="font-size: 17px; line-height: 1.8; margin-bottom: 0;">
+                            <li>Relación <strong>"parte-todo"</strong>
+                                débil</li>
+                            <li>Los objetos contenidos pueden existir
+                                independientemente</li>
+                            <li>Se representa con <strong>rombo vacío
+                                    (◇)</strong> del lado del contenedor</li>
+                            <li>Es binaria: solo conecta dos clases</li>
+                            <li>Ejemplo: Biblioteca tiene Libros (si cierras la
+                                biblioteca, los libros siguen existiendo)</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="slide-footer">
+                    <img src="/sustantiva.png" alt="Bootcamp"
+                        class="footer-logo">
+                    <div class="page-number">A11</div>
+                </div>
+            </div>
+
+            <!-- SLIDE APOYO 12: COLABORACIÓN Y COMPOSICIÓN (Parte 2 - Composición) -->
+            <div class="slide">
+                <div class="slide-header">
+                    <div class="slide-number">Apoyo Slide 12</div>
+                    <h1>Colaboración y Composición en un Diagrama de Clases</h1>
+                </div>
+                <div class="content">
+                    <h2>Composición - Relación "es parte de" (fuerte)</h2>
+
+                    <div class="highlight-box" style="margin-top: 30px;">
+                        <h3 style="color: white; margin-top: 0;">¿Qué es
+                            Composición?</h3>
+                        <p
+                            style="font-size: 18px; color: white; margin: 0; line-height: 1.8;">
+                            Es una relación <strong>más fuerte</strong> donde
+                            una clase está <strong>compuesta</strong> por otras.
+                            Si eliminas la clase contenedora, los objetos
+                            contenidos también se eliminan.
+                            No pueden existir por separado.
+                        </p>
+                    </div>
+
+                    <div class="two-columns" style="margin-top: 30px;">
+
+                        <div>
+                            <h3 style="color: var(--color-primary);">Ejemplo:
+                                Almacén y Cuentas</h3>
+                            <p style="font-size: 17px; line-height: 1.8;">
+                                Un <strong>Almacén</strong> está compuesto de
+                                <strong>Cuentas</strong>.
+                                Si el almacén se elimina, las cuentas también
+                                desaparecen porque
+                                solo tienen sentido dentro del almacén.
+                            </p>
+
+                            <div
+                                style="border: 3px solid #333; background: white; margin-top: 20px; border-radius: 8px; padding: 20px; text-align: center;">
+                                <div
+                                    style="display: inline-block; border: 2px solid #f44336; padding: 15px; margin: 10px; background: #ffe6e6;">
+                                    <strong>Almacen</strong>
+                                </div>
+                                <div
+                                    style="display: inline-block; margin: 0 10px;">
+                                    <div style="font-size: 24px;">◆───</div>
+                                </div>
+                                <div
+                                    style="display: inline-block; border: 2px solid #2196f3; padding: 15px; margin: 10px; background: #e3f2fd;">
+                                    <strong>Cuentas</strong>
+                                </div>
+                            </div>
+
+                            <!-- <div style="margin-top: 20px; text-align: center;">
+                                <div
+                                    style="display: inline-block; border: 2px solid #ff9800; padding: 15px; margin: 10px; background: #fff3e0;">
+                                    <strong>Ordenador</strong>
+                                </div>
+                                <div
+                                    style="display: inline-block; margin: 0 10px;">
+                                    <div style="font-size: 24px;">◆───</div>
+                                </div>
+                                <div style="display: inline-block;">
+                                    <div
+                                        style="border: 2px solid #4caf50; padding: 10px; margin: 5px; background: #e8f5e9; display: inline-block;">
+                                        CPU
+                                    </div>
+                                    <div
+                                        style="border: 2px solid #4caf50; padding: 10px; margin: 5px; background: #e8f5e9; display: inline-block;">
+                                        Pantalla
+                                    </div>
+                                    <div
+                                        style="border: 2px solid #4caf50; padding: 10px; margin: 5px; background: #e8f5e9; display: inline-block;">
+                                        Teclado
+                                    </div>
+                                </div>
+                            </div> -->
+
+                            <div class="note-box" style="margin-top: 20px;">
+                                <p style="margin: 0; font-size: 16px;">
+                                    <strong>Rombo lleno/negro (◆):</strong>
+                                    Indica composición fuerte.
+                                    Las partes no pueden existir sin el todo.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div>
+                            <h3 style="color: var(--color-primary);">Código
+                                Python</h3>
+                            <div class="code-block" style="margin-top: 15px;">
+                                <pre><code><span class="code-tag">class</span> <span class="code-attr">Cuenta</span>:
+    <span class="code-tag">def</span> <span class="code-attr">__init__</span>(self, numero, saldo):
+        self.numero = numero
+        self.saldo = saldo
+
+
+<span class="code-tag">class</span> <span class="code-attr">Almacen</span>:
+    <span class="code-tag">def</span> <span class="code-attr">__init__</span>(self, nombre):
+        self.nombre = nombre
+        <span class="code-comment"># Crea las cuentas DENTRO del almacén</span>
+        self.cuentas = [
+            <span class="code-attr">Cuenta</span>(<span class="code-value">"001"</span>, <span class="code-value">1000</span>),
+            <span class="code-attr">Cuenta</span>(<span class="code-value">"002"</span>, <span class="code-value">2000</span>)
+        ]
+    
+    <span class="code-tag">def</span> <span class="code-attr">mostrar_cuentas</span>(self):
+        <span class="code-tag">for</span> cuenta <span class="code-tag">in</span> self.cuentas:
+            <span class="code-tag">print</span>(<span class="code-value">f"Cuenta </span>{cuenta.numero}<span class="code-value">: $</span>{cuenta.saldo}<span class="code-value">"</span>)
+
+
+<span class="code-comment"># Uso:</span>
+almacen = <span class="code-attr">Almacen</span>(<span class="code-value">"Bodega Central"</span>)
+almacen.mostrar_cuentas()
+
+<span class="code-comment"># Si eliminamos el almacén:</span>
+<span class="code-tag">del</span> almacen
+
+<span class="code-comment"># Las cuentas también se eliminan</span>
+<span class="code-comment"># (no podemos acceder a ellas)</span></code></pre>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="card"
+                        style="margin-top: 30px; background: #fff3cd; border-left: 5px solid #ffc107;">
+                        <h3 style="color: #856404; margin-top: 0;">Diferencia
+                            Clave: Agregación vs Composición</h3>
+                        <table style="width: 100%; margin-top: 15px;">
+                            <tr style="background: white;">
+                                <th
+                                    style="padding: 15px; border: 2px solid #ffc107; text-align: left;">Aspecto</th>
+                                <th
+                                    style="padding: 15px; border: 2px solid #ffc107; text-align: left;">Agregación
+                                    (◇)</th>
+                                <th
+                                    style="padding: 15px; border: 2px solid #ffc107; text-align: left;">Composición
+                                    (◆)</th>
+                            </tr>
+                            <tr>
+                                <td
+                                    style="padding: 15px; border: 2px solid #ffc107;"><strong>Dependencia</strong></td>
+                                <td
+                                    style="padding: 15px; border: 2px solid #ffc107;">Débil</td>
+                                <td
+                                    style="padding: 15px; border: 2px solid #ffc107;">Fuerte</td>
+                            </tr>
+                            <tr style="background: white;">
+                                <td
+                                    style="padding: 15px; border: 2px solid #ffc107;"><strong>Vida
+                                        independiente</strong></td>
+                                <td
+                                    style="padding: 15px; border: 2px solid #ffc107;">Sí</td>
+                                <td
+                                    style="padding: 15px; border: 2px solid #ffc107;">No</td>
+                            </tr>
+                            <tr>
+                                <td
+                                    style="padding: 15px; border: 2px solid #ffc107;"><strong>Ejemplo</strong></td>
+                                <td
+                                    style="padding: 15px; border: 2px solid #ffc107;">Profesor
+                                    tiene Clase</td>
+                                <td
+                                    style="padding: 15px; border: 2px solid #ffc107;">Almacen
+                                    tiene Cuentas</td>
+                            </tr>
+                            <tr style="background: white;">
+                                <td
+                                    style="padding: 15px; border: 2px solid #ffc107;"><strong>Si
+                                        se elimina el todo</strong></td>
+                                <td
+                                    style="padding: 15px; border: 2px solid #ffc107;">Las
+                                    partes siguen</td>
+                                <td
+                                    style="padding: 15px; border: 2px solid #ffc107;">Las
+                                    partes se eliminan</td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+                <div class="slide-footer">
+                    <img src="/sustantiva.png" alt="Bootcamp"
+                        class="footer-logo">
+                    <div class="page-number">A12</div>
+                </div>
+            </div>
+
+            <!-- SLIDE APOYO 13: COLABORACIÓN Y COMPOSICIÓN (Parte 3 - Rombo Blanco vs Negro) -->
+            <div class="slide">
+                <div class="slide-header">
+                    <div class="slide-number">Apoyo Slide 13</div>
+                    <h1>Colaboración y Composición en un Diagrama de Clases</h1>
+                </div>
+                <div class="content">
+                    <h2>Rombo Blanco vs Rombo Negro - Diferencia visual</h2>
+
+                    <div
+                        style="display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 30px;">
+
+                        <div class="card"
+                            style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); color: white; padding: 30px;">
+                            <h3
+                                style="color: white; margin-top: 0; font-size: 24px;">◇
+                                Rombo Blanco (Vacío)</h3>
+                            <h4
+                                style="color: white; margin-top: 20px;">AGREGACIÓN</h4>
+                            <p
+                                style="font-size: 17px; line-height: 1.8; margin-top: 15px;">
+                                Las partes pueden existir sin el todo
+                            </p>
+                            <div
+                                style="background: rgba(255,255,255,0.2); padding: 20px; border-radius: 8px; margin-top: 20px;">
+                                <strong
+                                    style="font-size: 18px;">Ejemplo:</strong>
+                                <p style="margin: 10px 0 0 0; font-size: 16px;">
+                                    Un <strong>Almacén</strong> tiene
+                                    <strong>Clientes</strong>.
+                                    Si cierras el almacén, los clientes siguen
+                                    existiendo
+                                    (pueden ir a otro almacén).
+                                </p>
+                            </div>
+                            <div style="margin-top: 20px; text-align: center;">
+                                <div
+                                    style="display: inline-block; border: 2px solid white; padding: 15px; background: rgba(255,255,255,0.2);">
+                                    Almacén
+                                </div>
+                                <div
+                                    style="display: inline-block; margin: 0 10px;">
+                                    <div style="font-size: 28px;">◇───</div>
+                                </div>
+                                <div
+                                    style="display: inline-block; border: 2px solid white; padding: 15px; background: rgba(255,255,255,0.2);">
+                                    Cliente
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="card"
+                            style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); color: white; padding: 30px;">
+                            <h3
+                                style="color: white; margin-top: 0; font-size: 24px;">◆
+                                Rombo Negro (Lleno)</h3>
+                            <h4
+                                style="color: white; margin-top: 20px;">COMPOSICIÓN</h4>
+                            <p
+                                style="font-size: 17px; line-height: 1.8; margin-top: 15px;">
+                                Las partes NO pueden existir sin el todo
+                            </p>
+                            <div
+                                style="background: rgba(255,255,255,0.2); padding: 20px; border-radius: 8px; margin-top: 20px;">
+                                <strong
+                                    style="font-size: 18px;">Ejemplo:</strong>
+                                <p style="margin: 10px 0 0 0; font-size: 16px;">
+                                    Un <strong>Almacén</strong> está compuesto
+                                    de <strong>Cuentas</strong>.
+                                    Si cierras el almacén, las cuentas se
+                                    eliminan
+                                    (no tienen sentido sin el almacén).
+                                </p>
+                            </div>
+                            <div style="margin-top: 20px; text-align: center;">
+                                <div
+                                    style="display: inline-block; border: 2px solid white; padding: 15px; background: rgba(255,255,255,0.2);">
+                                    Almacén
+                                </div>
+                                <div
+                                    style="display: inline-block; margin: 0 10px;">
+                                    <div style="font-size: 28px;">◆───</div>
+                                </div>
+                                <div
+                                    style="display: inline-block; border: 2px solid white; padding: 15px; background: rgba(255,255,255,0.2);">
+                                    Cuentas
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="card"
+                        style="margin-top: 30px; background: #fff3cd; border-left: 5px solid #ffc107;">
+                        <h3 style="color: #856404; margin-top: 0;">¿Cómo Saber
+                            Cuál Usar?</h3>
+                        <p
+                            style="font-size: 18px; line-height: 1.8; margin-bottom: 15px;">
+                            Hazte esta pregunta:
+                            <strong>"Si elimino el objeto contenedor, ¿las partes siguen teniendo sentido?"</strong>
+                        </p>
+                        <div
+                            style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                            <div>
+                                <strong
+                                    style="color: var(--color-secondary); font-size: 18px;">Si
+                                    la respuesta es SÍ:</strong>
+                                <p style="margin: 10px 0 0 0; font-size: 16px;">
+                                    Usa <strong>◇ Agregación</strong><br>
+                                    Ejemplos: Universidad-Estudiante,
+                                    Biblioteca-Libros, Equipo-Jugadores
+                                </p>
+                            </div>
+                            <div>
+                                <strong
+                                    style="color: var(--color-secondary); font-size: 18px;">Si
+                                    la respuesta es NO:</strong>
+                                <p style="margin: 10px 0 0 0; font-size: 16px;">
+                                    Usa <strong>◆ Composición</strong><br>
+                                    Ejemplos: Casa-Habitaciones, Coche-Motor,
+                                    Persona-Corazón
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="highlight-box" style="margin-top: 30px;">
+                        <h3 style="color: white; margin-top: 0;">Regla
+                            Práctica</h3>
+                        <p style="font-size: 18px; color: white; margin: 0;">
+                            <strong>Rombo vacío (◇):</strong> "Tiene un"
+                            (relación débil)<br>
+                            <strong>Rombo lleno (◆):</strong>
+                            "Está compuesto de" (relación fuerte)
+                        </p>
+                    </div>
+                </div>
+                <div class="slide-footer">
+                    <img src="/sustantiva.png" alt="Bootcamp"
+                        class="footer-logo">
+                    <div class="page-number">A13</div>
+                </div>
+            </div>
+
+            <!-- SLIDE APOYO 14: INTERPRETANDO UN DIAGRAMA DE CLASES -->
+            <div class="slide">
+                <div class="slide-header">
+                    <div class="slide-number">Apoyo Slide 14</div>
+                    <h1>Interpretando un Diagrama de Clases</h1>
+                </div>
+                <div class="content">
+                    <h2>Cómo leer un diagrama complejo paso a paso</h2>
+
+                    <div class="card"
+                        style="margin-top: 30px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 30px;">
+                        <h3
+                            style="color: white; margin-top: 0; font-size: 24px;">Estrategia
+                            de Lectura</h3>
+                        <div
+                            style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; margin-top: 20px;">
+                            <div
+                                style="background: rgba(255,255,255,0.2); padding: 20px; border-radius: 8px;">
+                                <strong style="font-size: 20px;">1️⃣ Las
+                                    Clases</strong>
+                                <p style="margin: 10px 0 0 0; font-size: 15px;">
+                                    Identifica todas las clases (rectángulos).
+                                    ¿Qué "cosas" hay en el sistema?
+                                </p>
+                            </div>
+                            <div
+                                style="background: rgba(255,255,255,0.2); padding: 20px; border-radius: 8px;">
+                                <strong style="font-size: 20px;">2️⃣ Los
+                                    Atributos</strong>
+                                <p style="margin: 10px 0 0 0; font-size: 15px;">
+                                    ¿Qué datos tiene cada clase? Mira la sección
+                                    2 de cada rectángulo.
+                                </p>
+                            </div>
+                            <div
+                                style="background: rgba(255,255,255,0.2); padding: 20px; border-radius: 8px;">
+                                <strong style="font-size: 20px;">3️⃣ Las
+                                    Relaciones</strong>
+                                <p style="margin: 10px 0 0 0; font-size: 15px;">
+                                    ¿Cómo se conectan? Sigue las flechas y
+                                    líneas entre clases.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card"
+                        style="margin-top: 30px; background: #e3f2fd; border-left: 5px solid #2196f3;">
+                        <h3 style="color: #1565c0; margin-top: 0;">Ejemplo:
+                            Diagrama Universidad</h3>
+                        <p
+                            style="font-size: 17px; line-height: 1.8; margin-bottom: 15px;">
+                            Vamos a leer el diagrama de Universidad paso a paso:
+                        </p>
+
+                        <div
+                            style="background: white; padding: 20px; border-radius: 8px; margin-top: 15px;">
+                            <h4
+                                style="color: var(--color-primary); margin-top: 0;">PASO
+                                1: Identificar Clases</h4>
+                            <p style="font-size: 16px; margin: 0;">
+                                Veo 5 clases: <strong>Universidad</strong>,
+                                <strong>Departamento</strong>,
+                                <strong>Estudiante</strong>,
+                                <strong>Curso</strong>,
+                                <strong>Profesor</strong>
+                            </p>
+                        </div>
+
+                        <div
+                            style="background: white; padding: 20px; border-radius: 8px; margin-top: 15px;">
+                            <h4
+                                style="color: var(--color-primary); margin-top: 0;">PASO
+                                2: Leer Atributos</h4>
+                            <ul
+                                style="font-size: 16px; margin: 10px 0 0 0; line-height: 1.8;">
+                                <li><strong>Universidad:</strong> nombre,
+                                    dirección, teléfono</li>
+                                <li><strong>Estudiante:</strong> nombre,
+                                    idEstudiante</li>
+                                <li><strong>Curso:</strong> nombre, idCurso</li>
+                                <li><strong>Profesor:</strong> nombre</li>
+                            </ul>
+                        </div>
+
+                        <div
+                            style="background: white; padding: 20px; border-radius: 8px; margin-top: 15px;">
+                            <h4
+                                style="color: var(--color-primary); margin-top: 0;">PASO
+                                3: Interpretar Relaciones</h4>
+                            <ul
+                                style="font-size: 16px; margin: 10px 0 0 0; line-height: 1.8;">
+                                <li><strong>Universidad ◇ Departamento
+                                        (1..*):</strong> Una universidad tiene
+                                    muchos departamentos (agregación)</li>
+                                <li><strong>Universidad ◇ Estudiante
+                                        (1..*):</strong> Una universidad tiene
+                                    muchos estudiantes (agregación)</li>
+                                <li><strong>Estudiante → Curso:</strong> Un
+                                    estudiante asiste a cursos</li>
+                                <li><strong>Profesor → Curso:</strong> Un
+                                    profesor enseña cursos</li>
+                                <li><strong>Departamento ◇ Profesor
+                                        (1..*):</strong> Un departamento tiene
+                                    muchos profesores</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="card"
+                        style="margin-top: 30px; background: #fff3cd; border-left: 5px solid #ffc107;">
+                        <h3 style="color: #856404; margin-top: 0;">Código Python
+                            de una Parte</h3>
+                        <div class="code-block" style="margin-top: 15px;">
+                            <pre><code><span class="code-tag">class</span> <span class="code-attr">Universidad</span>:
+    <span class="code-tag">def</span> <span class="code-attr">__init__</span>(self, nombre, direccion, telefono):
+        self.nombre = nombre
+        self.direccion = direccion
+        self.telefono = telefono
+        self.departamentos = []  <span class="code-comment"># Agregación</span>
+        self.estudiantes = []     <span class="code-comment"># Agregación</span>
+    
+    <span class="code-tag">def</span> <span class="code-attr">añadir_estudiante</span>(self, estudiante):
+        self.estudiantes.append(estudiante)
+
+
+<span class="code-tag">class</span> <span class="code-attr">Estudiante</span>:
+    <span class="code-tag">def</span> <span class="code-attr">__init__</span>(self, nombre, id_estudiante):
+        self.nombre = nombre
+        self.id_estudiante = id_estudiante</code></pre>
+                        </div>
+                    </div>
+
+                    <div class="success-box" style="margin-top: 30px;">
+                        <h4 style="margin-top: 0;">Tip de Lectura</h4>
+                        <p style="font-size: 17px; margin: 0;">
+                            Empieza siempre por la clase principal (normalmente
+                            la que está arriba o al centro)
+                            y luego sigue las relaciones. Lee el diagrama como
+                            si contara una historia:
+                            "Una Universidad tiene Departamentos, que tienen Profesores, que enseñan Cursos..."
+                        </p>
+                    </div>
+                </div>
+                <div class="slide-footer">
+                    <img src="/sustantiva.png" alt="Bootcamp"
+                        class="footer-logo">
+                    <div class="page-number">A14</div>
+                </div>
+            </div>
+
+            <!-- SLIDE APOYO 15: EJERCICIO PROPUESTO 1 - TIPS Y AYUDA -->
+            <div class="slide">
+                <div class="slide-header">
+                    <div class="slide-number">Apoyo Slide 15</div>
+                    <h1>Ejercicio propuesto</h1>
+                </div>
+                <div class="content">
+                    <h2>Guía paso a paso para crear tu diagrama</h2>
+
+                    <div class="highlight-box" style="margin-top: 30px;">
+                        <h3 style="color: white; margin-top: 0;">Tu Tarea</h3>
+                        <p style="font-size: 18px; color: white; margin: 0;">
+                            Crear un diagrama de clase implementando modelo
+                            conceptual.
+                            Elige un sistema simple (biblioteca, tienda,
+                            restaurante, etc.) y dibuja su diagrama UML.
+                        </p>
+                    </div>
+
+                    <div class="card"
+                        style="margin-top: 30px; background: #e3f2fd; border-left: 5px solid #2196f3;">
+                        <h3 style="color: #1565c0; margin-top: 0;">PASO 1: Elige
+                            tu Sistema</h3>
+                        <p
+                            style="font-size: 17px; line-height: 1.8; margin-bottom: 15px;">
+                            Escoge algo que conozcas bien. Ejemplos:
+                        </p>
+                        <div
+                            style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+                            <div
+                                style="background: white; padding: 15px; border-radius: 5px;">
+                                <strong
+                                    style="color: var(--color-secondary);">Sistema
+                                    de Biblioteca</strong>
+                                <ul
+                                    style="margin: 10px 0 0 0; font-size: 15px;">
+                                    <li>Libro</li>
+                                    <li>Usuario</li>
+                                    <li>Préstamo</li>
+                                    <li>Bibliotecario</li>
+                                </ul>
+                            </div>
+                            <div
+                                style="background: white; padding: 15px; border-radius: 5px;">
+                                <strong
+                                    style="color: var(--color-secondary);">Sistema
+                                    de Tienda Online</strong>
+                                <ul
+                                    style="margin: 10px 0 0 0; font-size: 15px;">
+                                    <li>Producto</li>
+                                    <li>Cliente</li>
+                                    <li>Carrito</li>
+                                    <li>Pedido</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card"
+                        style="margin-top: 30px; background: #fff3cd; border-left: 5px solid #ffc107;">
+                        <h3 style="color: #856404; margin-top: 0;">PASO 2:
+                            Identifica las Clases</h3>
+                        <p
+                            style="font-size: 17px; line-height: 1.8; margin-bottom: 15px;">
+                            Piensa en los <strong>sustantivos</strong>
+                            principales de tu sistema. Esas son las clases.
+                        </p>
+                        <div
+                            style="background: white; padding: 15px; border-radius: 5px;">
+                            <strong>Ejemplo para Biblioteca:</strong>
+                            <p style="margin: 10px 0 0 0; font-size: 16px;">
+                                "Un <strong>Usuario</strong> puede pedir
+                                prestado un <strong>Libro</strong>.
+                                El <strong>Bibliotecario</strong> registra el
+                                <strong>Préstamo</strong>."
+                            </p>
+                            <p
+                                style="margin: 10px 0 0 0; font-size: 16px; color: #856404;">
+                                → Clases: Usuario, Libro, Bibliotecario,
+                                Préstamo
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="card"
+                        style="margin-top: 30px; background: #e8f5e9; border-left: 5px solid #4caf50;">
+                        <h3 style="color: #2e7d32; margin-top: 0;">PASO 3:
+                            Define Atributos</h3>
+                        <p
+                            style="font-size: 17px; line-height: 1.8; margin-bottom: 15px;">
+                            Para cada clase, piensa: <strong>¿Qué datos necesito
+                                guardar?</strong>
+                        </p>
+                        <div
+                            style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+                            <div
+                                style="background: white; padding: 15px; border-radius: 5px;">
+                                <strong
+                                    style="color: var(--color-secondary);">Libro</strong>
+                                <ul
+                                    style="margin: 10px 0 0 0; font-size: 15px;">
+                                    <li>- titulo : string</li>
+                                    <li>- autor : string</li>
+                                    <li>- isbn : string</li>
+                                    <li>- disponible : bool</li>
+                                </ul>
+                            </div>
+                            <div
+                                style="background: white; padding: 15px; border-radius: 5px;">
+                                <strong
+                                    style="color: var(--color-secondary);">Usuario</strong>
+                                <ul
+                                    style="margin: 10px 0 0 0; font-size: 15px;">
+                                    <li>+ nombre : string</li>
+                                    <li>+ email : string</li>
+                                    <li>- id_usuario : int</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card"
+                        style="margin-top: 30px; background: #f3e5f5; border-left: 5px solid #9c27b0;">
+                        <h3 style="color: #7b1fa2; margin-top: 0;">PASO 4:
+                            Define Métodos</h3>
+                        <p
+                            style="font-size: 17px; line-height: 1.8; margin-bottom: 15px;">
+                            Piensa en las <strong>acciones</strong> que puede
+                            hacer cada clase.
+                        </p>
+                        <div
+                            style="background: white; padding: 15px; border-radius: 5px;">
+                            <strong>Ejemplo para Libro:</strong>
+                            <ul
+                                style="margin: 10px 0 0 0; font-size: 15px; line-height: 1.8;">
+                                <li>+ prestar() : void</li>
+                                <li>+ devolver() : void</li>
+                                <li>+ esta_disponible() : bool</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="card"
+                        style="margin-top: 30px; background: #fce4ec; border-left: 5px solid #e91e63;">
+                        <h3 style="color: #c2185b; margin-top: 0;">PASO 5:
+                            Dibuja las Relaciones</h3>
+                        <p
+                            style="font-size: 17px; line-height: 1.8; margin-bottom: 15px;">
+                            Conecta las clases con líneas. Pregúntate:
+                        </p>
+                        <ul
+                            style="font-size: 16px; line-height: 1.8; margin-bottom: 0;">
+                            <li>¿Una clase "tiene" objetos de otra? → Agregación
+                                (◇)</li>
+                            <li>¿Una clase "está compuesta" de otra? →
+                                Composición (◆)</li>
+                            <li>¿Cuántos objetos se relacionan? → 1, 1..*, 0..1,
+                                etc.</li>
+                        </ul>
+                    </div>
+
+                    <div class="success-box" style="margin-top: 30px;">
+                        <h4 style="margin-top: 0;">Tips Finales</h4>
+                        <ul style="margin-bottom: 0; line-height: 1.8;">
+                            <li>Empieza simple: 3-4 clases es suficiente</li>
+                            <li>No necesitas dibujar TODOS los métodos, solo los
+                                importantes</li>
+                            <li>Usa papel y lápiz primero, es más fácil
+                                borrar</li>
+                            <li>Pregúntate:
+                                "¿Este diagrama explica cómo funciona el sistema?"</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="slide-footer">
+                    <img src="/sustantiva.png" alt="Bootcamp"
+                        class="footer-logo">
+                    <div class="page-number">A15</div>
+                </div>
+            </div>
+
+            <!-- SLIDE APOYO 16: EJERCICIO PROPUESTO 2 - DE DIAGRAMA A CÓDIGO -->
+            <div class="slide">
+                <div class="slide-header">
+                    <div class="slide-number">Apoyo Slide 16</div>
+                    <h1>Ejercicio propuesto</h1>
+                </div>
+                <div class="content">
+                    <h2>De diagrama a código - Guía práctica</h2>
+
+                    <div class="highlight-box" style="margin-top: 30px;">
+                        <h3 style="color: white; margin-top: 0;">Tu Tarea</h3>
+                        <p style="font-size: 18px; color: white; margin: 0;">
+                            Modificar el diagrama anterior para obtener como
+                            resultado un modelo de implementación.
+                            Es decir, convertir tu diagrama UML a código Python
+                            completo y funcional.
+                        </p>
+                    </div>
+
+                    <div class="card"
+                        style="margin-top: 30px; background: #e3f2fd; border-left: 5px solid #2196f3;">
+                        <h3 style="color: #1565c0; margin-top: 0;">Estrategia de
+                            Conversión</h3>
+                        <div
+                            style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; margin-top: 15px;">
+                            <div
+                                style="background: white; padding: 15px; border-radius: 5px;">
+                                <strong
+                                    style="color: var(--color-secondary); font-size: 17px;">1️⃣
+                                    Cada Clase → class</strong>
+                                <p style="margin: 10px 0 0 0; font-size: 15px;">
+                                    Cada rectángulo del diagrama es una
+                                    <code>class</code> en Python
+                                </p>
+                            </div>
+                            <div
+                                style="background: white; padding: 15px; border-radius: 5px;">
+                                <strong
+                                    style="color: var(--color-secondary); font-size: 17px;">2️⃣
+                                    Atributos → __init__</strong>
+                                <p style="margin: 10px 0 0 0; font-size: 15px;">
+                                    Los atributos se definen en el constructor
+                                    <code>__init__</code>
+                                </p>
+                            </div>
+                            <div
+                                style="background: white; padding: 15px; border-radius: 5px;">
+                                <strong
+                                    style="color: var(--color-secondary); font-size: 17px;">3️⃣
+                                    Métodos → def</strong>
+                                <p style="margin: 10px 0 0 0; font-size: 15px;">
+                                    Cada método UML es una función
+                                    <code>def</code> en la clase
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card"
+                        style="margin-top: 30px; background: #fff3cd; border-left: 5px solid #ffc107;">
+                        <h3 style="color: #856404; margin-top: 0;">Ejemplo: De
+                            UML a Python</h3>
+
+                        <div
+                            style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 15px;">
+                            <div>
+                                <h4
+                                    style="color: var(--color-primary); margin-top: 0;">Diagrama
+                                    UML</h4>
+                                <div
+                                    style="border: 3px solid #333; background: white; border-radius: 8px; overflow: hidden;">
+                                    <div
+                                        style="background: #f78a42; color: white; padding: 12px; text-align: center; font-weight: bold;">
+                                        Libro
+                                    </div>
+                                    <div
+                                        style="border-bottom: 2px solid #333; padding: 12px; font-size: 15px;">
+                                        - titulo : string<br>
+                                        - autor : string<br>
+                                        + disponible : bool
+                                    </div>
+                                    <div
+                                        style="padding: 12px; font-size: 15px;">
+                                        + prestar() : void<br>
+                                        + devolver() : void<br>
+                                        + esta_disponible() : bool
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div>
+                                <h4
+                                    style="color: var(--color-primary); margin-top: 0;">Código
+                                    Python</h4>
+                                <div class="code-block">
+                                    <pre><code><span class="code-tag">class</span> <span class="code-attr">Libro</span>:
+    <span class="code-tag">def</span> <span class="code-attr">__init__</span>(self, titulo, autor):
+        self.__titulo = titulo      <span class="code-comment"># - privado</span>
+        self.__autor = autor        <span class="code-comment"># - privado</span>
+        self.disponible = <span class="code-value">True</span>    <span class="code-comment"># + público</span>
+    
+    <span class="code-tag">def</span> <span class="code-attr">prestar</span>(self):
+        self.disponible = <span class="code-value">False</span>
+        <span class="code-tag">print</span>(<span class="code-value">"Libro prestado"</span>)
+    
+    <span class="code-tag">def</span> <span class="code-attr">devolver</span>(self):
+        self.disponible = <span class="code-value">True</span>
+        <span class="code-tag">print</span>(<span class="code-value">"Libro devuelto"</span>)
+    
+    <span class="code-tag">def</span> <span class="code-attr">esta_disponible</span>(self):
+        <span class="code-tag">return</span> self.disponible</code></pre>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card"
+                        style="margin-top: 30px; background: #e8f5e9; border-left: 5px solid #4caf50;">
+                        <h3 style="color: #2e7d32; margin-top: 0;">Checklist de
+                            Implementación</h3>
+                        <table style="width: 100%; margin-top: 15px;">
+                            <tr style="background: white;">
+                                <td
+                                    style="padding: 12px; border: 2px solid #4caf50; width: 30px;">☐</td>
+                                <td
+                                    style="padding: 12px; border: 2px solid #4caf50;"><strong>Crear
+                                        clase con nombre correcto</strong></td>
+                            </tr>
+                            <tr>
+                                <td
+                                    style="padding: 12px; border: 2px solid #4caf50;">☐</td>
+                                <td
+                                    style="padding: 12px; border: 2px solid #4caf50;">Definir
+                                    <code>__init__</code> con todos los
+                                    atributos</td>
+                            </tr>
+                            <tr style="background: white;">
+                                <td
+                                    style="padding: 12px; border: 2px solid #4caf50;">☐</td>
+                                <td
+                                    style="padding: 12px; border: 2px solid #4caf50;">Respetar
+                                    visibilidad (+ = normal, - = __, # = _)</td>
+                            </tr>
+                            <tr>
+                                <td
+                                    style="padding: 12px; border: 2px solid #4caf50;">☐</td>
+                                <td
+                                    style="padding: 12px; border: 2px solid #4caf50;">Implementar
+                                    cada método con su lógica</td>
+                            </tr>
+                            <tr style="background: white;">
+                                <td
+                                    style="padding: 12px; border: 2px solid #4caf50;">☐</td>
+                                <td
+                                    style="padding: 12px; border: 2px solid #4caf50;">Usar
+                                    <code>return</code> si el método retorna
+                                    algo (no void)</td>
+                            </tr>
+                            <tr>
+                                <td
+                                    style="padding: 12px; border: 2px solid #4caf50;">☐</td>
+                                <td
+                                    style="padding: 12px; border: 2px solid #4caf50;">Implementar
+                                    relaciones (listas para
+                                    agregación/composición)</td>
+                            </tr>
+                            <tr style="background: white;">
+                                <td
+                                    style="padding: 12px; border: 2px solid #4caf50;">☐</td>
+                                <td
+                                    style="padding: 12px; border: 2px solid #4caf50;">Probar
+                                    el código creando objetos y llamando
+                                    métodos</td>
+                            </tr>
+                        </table>
+                    </div>
+
+                    <div class="card"
+                        style="margin-top: 30px; background: #f3e5f5; border-left: 5px solid #9c27b0;">
+                        <h3 style="color: #7b1fa2; margin-top: 0;">Implementando
+                            Relaciones</h3>
+                        <div
+                            style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 15px;">
+                            <div>
+                                <strong
+                                    style="color: var(--color-secondary);">Agregación
+                                    (◇)</strong>
+                                <div class="code-block"
+                                    style="margin-top: 10px;">
+                                    <pre><code><span class="code-tag">class</span> <span class="code-attr">Biblioteca</span>:
+    <span class="code-tag">def</span> <span class="code-attr">__init__</span>(self):
+        self.libros = []  <span class="code-comment"># Lista vacía</span>
+    
+    <span class="code-tag">def</span> <span class="code-attr">agregar_libro</span>(self, libro):
+        self.libros.append(libro)</code></pre>
+                                </div>
+                            </div>
+                            <div>
+                                <strong
+                                    style="color: var(--color-secondary);">Composición
+                                    (◆)</strong>
+                                <div class="code-block"
+                                    style="margin-top: 10px;">
+                                    <pre><code><span class="code-tag">class</span> <span class="code-attr">Coche</span>:
+    <span class="code-tag">def</span> <span class="code-attr">__init__</span>(self):
+        <span class="code-comment"># Crea el motor AQUÍ</span>
+        self.motor = <span class="code-attr">Motor</span>()</code></pre>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="success-box" style="margin-top: 30px;">
+                        <h4 style="margin-top: 0;">Pasos Finales</h4>
+                        <ol
+                            style="margin-bottom: 0; line-height: 1.8; font-size: 17px;">
+                            <li>Convierte TODAS las clases de tu diagrama a
+                                código Python</li>
+                            <li>Implementa las relaciones usando listas o
+                                atributos</li>
+                            <li>Prueba tu código creando objetos y llamando
+                                métodos</li>
+                            <li>Verifica que funcione como esperabas según tu
+                                diagrama</li>
+                        </ol>
+                    </div>
+                </div>
+                <div class="slide-footer">
+                    <img src="/sustantiva.png" alt="Bootcamp"
+                        class="footer-logo">
+                    <div class="page-number">A16</div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="navigation">
+            <button id="prevBtn" onclick="changeSlide(-1)">← Anterior</button>
+            <button id="nextBtn" onclick="changeSlide(1)">Siguiente →</button>
+        </div>
+
+        <script src="./diagrama.js"></script>
+    </body>
+</html>
